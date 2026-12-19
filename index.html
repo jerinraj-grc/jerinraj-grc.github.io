@@ -1,27 +1,11 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Jerinraj Tharmaraj | Cloud Security & GRC Portfolio</title>
   <style>
     :root {
-      --bg: #09090b;
-      --card: #111114;
-      --card-hover: #16161b;
-      --border: #27272a;
-      --text-main: #fafafa;
-      --text-muted: #a1a1aa;
-      --text-sub: #71717a;
-      --accent: #10b981;
-      --accent-soft: rgba(16, 185, 129, 0.14);
-      --accent-border: rgba(16, 185, 129, 0.35);
-      --gold: #eab308;
-      --tag-bg: #18181b;
-      --tag-text: #34d399;
-      --btn-sec-bg: #18181b;
-    }
-    [data-theme="light"] {
       --bg: #f8fafc;
       --card: #ffffff;
       --card-hover: #f1f5f9;
@@ -36,6 +20,22 @@
       --tag-bg: #f1f5f9;
       --tag-text: #047857;
       --btn-sec-bg: #f1f5f9;
+    }
+    [data-theme="dark"] {
+      --bg: #09090b;
+      --card: #111114;
+      --card-hover: #16161b;
+      --border: #27272a;
+      --text-main: #fafafa;
+      --text-muted: #a1a1aa;
+      --text-sub: #71717a;
+      --accent: #10b981;
+      --accent-soft: rgba(16, 185, 129, 0.14);
+      --accent-border: rgba(16, 185, 129, 0.35);
+      --gold: #eab308;
+      --tag-bg: #18181b;
+      --tag-text: #34d399;
+      --btn-sec-bg: #18181b;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -271,7 +271,7 @@
     <div class="topbar-inner">
       <span class="brand">JERINRAJ // CLOUD SECURITY &amp; GRC</span>
       <button class="theme-btn" id="theme-toggle" onclick="toggleTheme()">
-        <span id="theme-icon">☀️</span> <span id="theme-label">Light Mode</span>
+        <span id="theme-icon">🌙</span> <span id="theme-label">Dark Mode</span>
       </button>
     </div>
   </div>
@@ -292,7 +292,7 @@
 
       <div class="side-links">
         <a href="https://linkedin.com" target="_blank" class="side-link">LinkedIn ↗</a>
-        <a href="https://github.com/jerinraj-grc" target="_blank" class="side-link">GitHub ↗</a>
+        <a href="https://github.com" target="_blank" class="side-link">GitHub ↗</a>
       </div>
       <a href="mailto:jerinraj256@gmail.com" class="side-link" style="display:block;margin-top:8px;">jerinraj256@gmail.com</a>
 
@@ -423,19 +423,23 @@
   </div>
 
   <script>
-    // Theme Switcher with LocalStorage Memory
+    // Theme Switcher with Light Mode Default
     function applyTheme(theme) {
       document.documentElement.setAttribute('data-theme', theme);
-      document.getElementById('theme-icon').textContent = theme === 'dark' ? '☀️' : '🌙';
-      document.getElementById('theme-label').textContent = theme === 'dark' ? 'Light Mode' : 'Dark Mode';
+      document.getElementById('theme-icon').textContent = theme === 'light' ? '🌙' : '☀️';
+      document.getElementById('theme-label').textContent = theme === 'light' ? 'Dark Mode' : 'Light Mode';
       localStorage.setItem('jerin-theme', theme);
     }
     function toggleTheme() {
       const current = document.documentElement.getAttribute('data-theme');
-      applyTheme(current === 'dark' ? 'light' : 'dark');
+      applyTheme(current === 'light' ? 'dark' : 'light');
     }
     const savedTheme = localStorage.getItem('jerin-theme');
-    if (savedTheme) applyTheme(savedTheme);
+    if (savedTheme) {
+      applyTheme(savedTheme);
+    } else {
+      applyTheme('light');
+    }
 
     // Interactive Risk Filter
     const risks = [
