@@ -216,7 +216,6 @@ footer {
 <aside class="sidebar">
   <div class="panel profile">
 
-    <!-- PROFILE IMAGE: keep profile.jpg in the same folder as index.html -->
     <div class="avatar">
       <img
         id="profileImage"
@@ -234,9 +233,21 @@ footer {
     <a class="btn" href="resume.pdf" download>Download Resume ↓</a>
 
     <div class="contact-list">
-      <p><strong>Email:</strong> <a href="mailto:jerinraj256@gmail.com">jerinraj256@gmail.com</a></p>
-      <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/" target="_blank" rel="noopener">Add your profile</a></p>
-      <p><strong>GitHub:</strong> <a href="https://github.com/" target="_blank" rel="noopener">Add your profile</a></p>
+      <p><strong>Email:</strong>
+        <a href="mailto:jerinraj256@gmail.com">jerinraj256@gmail.com</a>
+      </p>
+
+      <p><strong>LinkedIn:</strong>
+        <a href="https://www.linkedin.com/in/jerin-raj-grc/" target="_blank" rel="noopener noreferrer">
+          View LinkedIn Profile ↗
+        </a>
+      </p>
+
+      <p><strong>GitHub:</strong>
+        <a href="https://github.com/jerinraj-grc" target="_blank" rel="noopener noreferrer">
+          View GitHub Profile ↗
+        </a>
+      </p>
     </div>
 
     <div class="credentials">
@@ -355,7 +366,7 @@ footer {
     <span class="eyebrow">AWS · Cloud Security · GRC</span>
     <h3>Cloud Security Is More Than Technology: Why Governance, Risk, and Compliance Matter in AWS</h3>
     <p>An article exploring why effective cloud security requires more than technical controls, and how governance, risk management and compliance contribute to a secure AWS environment.</p>
-    <a href="https://builder.aws.com/content/3NkJzfVmBvtCwVHbvtfVibAjvKN/cloud-security-is-more-than-technology-why-governance-risk-and-compliance-matter-in-aws" target="_blank" rel="noopener">Read on AWS Builder →</a>
+    <a href="https://builder.aws.com/content/3NkJzfVmBvtCwVHbvtfVibAjvKN/cloud-security-is-more-than-technology-why-governance-risk-and-compliance-matter-in-aws" target="_blank" rel="noopener noreferrer">Read on AWS Builder →</a>
   </div>
 </section>
 
@@ -373,9 +384,10 @@ const root = document.documentElement;
 const themeToggle = document.getElementById("themeToggle");
 
 const savedTheme = localStorage.getItem("portfolio-theme");
-if (savedTheme) {
-  root.setAttribute("data-theme", savedTheme);
+if (savedTheme === "dark") {
+  root.setAttribute("data-theme", "dark");
 }
+
 themeToggle.textContent =
   root.getAttribute("data-theme") === "dark" ? "☀" : "☾";
 
