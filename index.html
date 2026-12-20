@@ -1,9 +1,13 @@
+
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jerinraj Tharmaraj | Cloud Security & GRC Portfolio</title>
+  <meta name="description" content="Jerinraj Tharmaraj — final-year Cybersecurity student focused on Cloud Security, Governance, Risk and Compliance." />
+  <meta name="theme-color" content="#f8fafc" />
+  <title>Jerinraj Tharmaraj | Cloud Security &amp; GRC Portfolio</title>
+
   <style>
     :root {
       --bg: #f8fafc;
@@ -20,7 +24,9 @@
       --tag-bg: #f1f5f9;
       --tag-text: #047857;
       --btn-sec-bg: #f1f5f9;
+      color-scheme: light;
     }
+
     [data-theme="dark"] {
       --bg: #09090b;
       --card: #111114;
@@ -36,19 +42,47 @@
       --tag-bg: #18181b;
       --tag-text: #34d399;
       --btn-sec-bg: #18181b;
+      color-scheme: dark;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
+
     body {
       background: var(--bg);
       color: var(--text-main);
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       line-height: 1.6;
       transition: background 0.25s ease, color 0.25s ease;
     }
+
     a { text-decoration: none; color: inherit; }
 
-    /* Top Bar */
+    a:focus-visible, button:focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 3px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 8px;
+      z-index: 100;
+      background: var(--card);
+      color: var(--text-main);
+      padding: 10px 14px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+
+    .skip-link:focus { left: 8px; }
+
+    /* Top Navigation */
+
     .topbar {
       border-bottom: 1px solid var(--border);
       background: var(--card);
@@ -56,6 +90,7 @@
       top: 0;
       z-index: 50;
     }
+
     .topbar-inner {
       max-width: 1180px;
       margin: 0 auto;
@@ -63,7 +98,9 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 16px;
     }
+
     .brand {
       font-size: 12px;
       font-weight: 800;
@@ -71,6 +108,26 @@
       color: var(--accent);
       text-transform: uppercase;
     }
+
+    .top-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .top-nav {
+      display: flex;
+      gap: 16px;
+    }
+
+    .top-nav a {
+      color: var(--text-muted);
+      font-size: 12px;
+      font-weight: 650;
+    }
+
+    .top-nav a:hover { color: var(--accent); }
+
     .theme-btn {
       background: var(--btn-sec-bg);
       color: var(--text-main);
@@ -84,33 +141,34 @@
       align-items: center;
       gap: 6px;
       transition: 0.2s;
+      white-space: nowrap;
     }
+
     .theme-btn:hover { border-color: var(--accent); }
 
-    /* Two-Column Layout */
+    /* Main Layout */
+
     .layout {
       max-width: 1180px;
       margin: 0 auto;
       padding: 32px 24px 64px;
       display: grid;
-      grid-template-columns: 310px 1fr;
+      grid-template-columns: 310px minmax(0, 1fr);
       gap: 28px;
       align-items: start;
     }
-    @media (max-width: 880px) {
-      .layout { grid-template-columns: 1fr; }
-      .sidebar { position: static !important; }
-    }
 
-    /* Left Sidebar */
+    /* Sidebar */
+
     .sidebar {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 26px 22px;
       position: sticky;
-      top: 72px;
+      top: 76px;
     }
+
     .avatar-wrap {
       width: 112px;
       height: 112px;
@@ -120,18 +178,21 @@
       background: linear-gradient(135deg, var(--accent), var(--gold));
       position: relative;
     }
-    .avatar-wrap img {
-      width: 100%;
-      height: 100%;
-      border-radius: 50%;
-      object-fit: cover;
-      background: var(--bg);
-      display: block;
-    }
+
+    .avatar-wrap img,
     .avatar-fallback {
       width: 100%;
       height: 100%;
       border-radius: 50%;
+    }
+
+    .avatar-wrap img {
+      object-fit: cover;
+      background: var(--bg);
+      display: block;
+    }
+
+    .avatar-fallback {
       background: var(--bg);
       color: var(--accent);
       display: flex;
@@ -140,9 +201,27 @@
       font-size: 32px;
       font-weight: 800;
     }
-    .side-name { text-align: center; font-size: 21px; font-weight: 800; }
-    .side-role { text-align: center; font-size: 13px; font-weight: 600; color: var(--accent); margin-top: 4px; }
-    .side-loc { text-align: center; font-size: 12px; color: var(--text-sub); margin-top: 6px; }
+
+    .side-name {
+      text-align: center;
+      font-size: 21px;
+      font-weight: 800;
+    }
+
+    .side-role {
+      text-align: center;
+      font-size: 13px;
+      font-weight: 650;
+      color: var(--accent);
+      margin-top: 4px;
+    }
+
+    .side-loc {
+      text-align: center;
+      font-size: 12px;
+      color: var(--text-sub);
+      margin-top: 6px;
+    }
 
     .btn-full {
       display: block;
@@ -157,13 +236,19 @@
       margin-top: 18px;
       transition: 0.2s;
     }
-    .btn-full:hover { opacity: 0.9; }
+
+    .btn-full:hover {
+      opacity: 0.9;
+      transform: translateY(-1px);
+    }
+
     .side-links {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 8px;
       margin-top: 10px;
     }
+
     .side-link {
       background: var(--btn-sec-bg);
       border: 1px solid var(--border);
@@ -173,14 +258,53 @@
       font-size: 12px;
       font-weight: 600;
       color: var(--text-main);
+      display: inline-block;
     }
-    .side-link:hover { border-color: var(--accent); color: var(--accent); }
 
-    .side-divider { border-top: 1px solid var(--border); margin: 20px 0; }
-    .side-label { font-size: 11px; font-weight: 700; letter-spacing: 0.8px; color: var(--text-sub); text-transform: uppercase; margin-bottom: 12px; }
-    .cred-item { margin-bottom: 12px; font-size: 12.5px; }
-    .cred-title { font-weight: 700; color: var(--text-main); display: flex; align-items: center; gap: 6px; }
-    .cred-sub { font-size: 11.5px; color: var(--text-sub); padding-left: 16px; }
+    .side-link:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .email-link {
+      display: block;
+      margin-top: 8px;
+      overflow-wrap: anywhere;
+    }
+
+    .side-divider {
+      border-top: 1px solid var(--border);
+      margin: 20px 0;
+    }
+
+    .side-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      color: var(--text-sub);
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .cred-item {
+      margin-bottom: 12px;
+      font-size: 12.5px;
+    }
+
+    .cred-title {
+      font-weight: 700;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .cred-sub {
+      font-size: 11.5px;
+      color: var(--text-sub);
+      padding-left: 16px;
+    }
+
     .status-pill {
       margin-top: 16px;
       padding: 8px 12px;
@@ -194,16 +318,32 @@
       align-items: center;
       gap: 8px;
     }
-    .pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); flex-shrink: 0; }
 
-    /* Right Main Content */
-    .main { display: flex; flex-direction: column; gap: 24px; }
+    .pulse {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+
+    /* Main Content */
+
+    .main {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      min-width: 0;
+    }
+
     .panel {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 26px;
+      min-width: 0;
     }
+
     .sec-title {
       font-size: 12px;
       font-weight: 800;
@@ -212,26 +352,63 @@
       color: var(--accent);
       margin-bottom: 10px;
     }
-    .philo-text { font-size: 15px; color: var(--text-muted); }
+
+    .philo-text {
+      font-size: 15px;
+      color: var(--text-muted);
+    }
+
     .philo-text strong { color: var(--text-main); }
+
+    .small-note {
+      color: var(--text-sub);
+      font-size: 11.5px;
+      margin-top: 10px;
+    }
+
+    /* Project Cards */
 
     .proj-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
       gap: 16px;
       margin-top: 14px;
     }
+
     .proj-card {
       background: var(--bg);
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 20px;
       transition: 0.2s;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
     }
-    .proj-card:hover { border-color: var(--accent); transform: translateY(-2px); }
-    .proj-card h3 { font-size: 16px; font-weight: 700; margin-bottom: 8px; }
-    .proj-card p { font-size: 13px; color: var(--text-muted); }
-    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+
+    .proj-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .proj-card h3 {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .proj-card p {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 14px;
+    }
+
     .tag {
       background: var(--tag-bg);
       color: var(--tag-text);
@@ -241,11 +418,32 @@
       font-size: 11px;
       font-weight: 600;
     }
-    .status-badge { display: inline-block; margin-top: 12px; font-size: 11px; font-weight: 700; }
 
-    /* Risk Lab Table */
-    .lab-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; }
-    .filter-btns { display: flex; gap: 6px; }
+    .status-badge {
+      display: inline-block;
+      margin-top: auto;
+      padding-top: 14px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    /* Risk Register */
+
+    .lab-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .filter-btns {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
     .f-btn {
       background: var(--btn-sec-bg);
       color: var(--text-muted);
@@ -256,214 +454,813 @@
       font-weight: 600;
       cursor: pointer;
     }
-    .f-btn.active { background: var(--accent); color: #ffffff; border-color: var(--accent); }
-    table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
-    th { text-align: left; color: var(--text-sub); font-size: 11px; text-transform: uppercase; padding: 10px 8px; border-bottom: 1px solid var(--border); }
-    td { padding: 11px 8px; border-bottom: 1px solid var(--border); color: var(--text-muted); }
-    .sev-crit { background: rgba(244, 63, 94, 0.15); color: #f43f5e; padding: 2px 7px; border-radius: 4px; font-size: 10.5px; font-weight: 700; }
-    .sev-high { background: rgba(234, 179, 8, 0.16); color: var(--gold); padding: 2px 7px; border-radius: 4px; font-size: 10.5px; font-weight: 700; }
+
+    .f-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      width: 100%;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+      min-width: 620px;
+    }
+
+    th {
+      text-align: left;
+      color: var(--text-sub);
+      font-size: 11px;
+      text-transform: uppercase;
+      padding: 10px 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    td {
+      padding: 11px 8px;
+      border-bottom: 1px solid var(--border);
+      color: var(--text-muted);
+      vertical-align: top;
+    }
+
+    tbody tr:last-child td { border-bottom: 0; }
+
+    .risk-name {
+      font-weight: 650;
+      color: var(--text-main);
+    }
+
+    .sev-crit,
+    .sev-high {
+      display: inline-block;
+      padding: 2px 7px;
+      border-radius: 4px;
+      font-size: 10.5px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .sev-crit {
+      background: rgba(244, 63, 94, 0.15);
+      color: #f43f5e;
+    }
+
+    .sev-high {
+      background: rgba(234, 179, 8, 0.16);
+      color: var(--gold);
+    }
+
+    .framework {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    /* Article */
+
+    .article-panel {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .article-panel h3 {
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .article-panel p {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .article-btn {
+      background: var(--btn-sec-bg);
+      border: 1px solid var(--border);
+      padding: 9px 16px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .article-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .footer {
+      text-align: center;
+      color: var(--text-sub);
+      font-size: 11.5px;
+      padding: 4px 0 0;
+    }
+
+    /* Responsive Design */
+
+    @media (max-width: 880px) {
+      .layout {
+        grid-template-columns: 1fr;
+        padding-top: 22px;
+      }
+
+      .sidebar { position: static; }
+      .top-nav { display: none; }
+    }
+
+    @media (max-width: 520px) {
+      .topbar-inner { padding: 11px 16px; }
+
+      .brand {
+        font-size: 10px;
+        letter-spacing: 0.7px;
+      }
+
+      .theme-btn {
+        padding: 6px 10px;
+        font-size: 11px;
+      }
+
+      .layout {
+        padding: 18px 14px 40px;
+        gap: 18px;
+      }
+
+      .panel { padding: 20px 17px; }
+      .sidebar { padding: 22px 18px; }
+      .proj-grid { grid-template-columns: 1fr; }
+      .lab-head { align-items: flex-start; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+      }
+    }
   </style>
 </head>
+
 <body>
 
-  <!-- Top Navigation with Theme Toggle -->
-  <div class="topbar">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Top Navigation -->
+
+  <header class="topbar">
     <div class="topbar-inner">
-      <span class="brand">JERINRAJ // CLOUD SECURITY &amp; GRC</span>
-      <button class="theme-btn" id="theme-toggle" onclick="toggleTheme()">
-        <span id="theme-icon">🌙</span> <span id="theme-label">Dark Mode</span>
-      </button>
+
+      <span class="brand">
+        JERINRAJ // CLOUD SECURITY &amp; GRC
+      </span>
+
+      <div class="top-actions">
+
+        <nav class="top-nav" aria-label="Main navigation">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#risk-lab">Risk Lab</a>
+          <a href="#writing">Writing</a>
+        </nav>
+
+        <button
+          class="theme-btn"
+          id="theme-toggle"
+          type="button"
+          aria-label="Switch to dark mode"
+        >
+          <span id="theme-icon" aria-hidden="true">🌙</span>
+          <span id="theme-label">Dark Mode</span>
+        </button>
+
+      </div>
     </div>
-  </div>
+  </header>
 
   <div class="layout">
-    <!-- Left Executive Sidebar -->
-    <aside class="sidebar">
+
+    <!-- PROFILE SIDEBAR -->
+
+    <aside class="sidebar" aria-label="Profile and credentials">
+
       <div class="avatar-wrap">
-        <img src="profile.jpg" alt="Jerinraj Tharmaraj" onerror="this.style.display='none'; document.getElementById('initials').style.display='flex';" />
-        <div id="initials" class="avatar-fallback" style="display:none;">JT</div>
+
+        <img
+          src="profile.jpg"
+          alt="Portrait of Jerinraj Tharmaraj"
+          id="profile-photo"
+        />
+
+        <div
+          id="initials"
+          class="avatar-fallback"
+          hidden
+          aria-label="JT initials"
+        >
+          JT
+        </div>
+
       </div>
 
       <h1 class="side-name">Jerinraj Tharmaraj</h1>
-      <div class="side-role">Cloud Security &amp; GRC Analyst</div>
-      <div class="side-loc">Ajman, UAE Roots • Chennai, India</div>
 
-      <a href="resume.pdf" target="_blank" class="btn-full">Download Resume (PDF) ⬇</a>
+      <div class="side-role">
+        Aspiring Cloud Security &amp; GRC Professional
+      </div>
+
+      <div class="side-loc">
+        Chennai, India · UAE career interests
+      </div>
+
+      <a
+        href="resume.pdf"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn-full"
+      >
+        Download Resume (PDF) ⬇
+      </a>
 
       <div class="side-links">
-        <a href="https://linkedin.com" target="_blank" class="side-link">LinkedIn ↗</a>
-        <a href="https://github.com" target="_blank" class="side-link">GitHub ↗</a>
+
+        <!-- REPLACE WITH YOUR ACTUAL LINKEDIN URL -->
+
+        <a
+          href="https://www.linkedin.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="side-link"
+        >
+          LinkedIn ↗
+        </a>
+
+        <!-- REPLACE WITH YOUR ACTUAL GITHUB URL -->
+
+        <a
+          href="https://github.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="side-link"
+        >
+          GitHub ↗
+        </a>
+
       </div>
-      <a href="mailto:jerinraj256@gmail.com" class="side-link" style="display:block;margin-top:8px;">jerinraj256@gmail.com</a>
+
+      <a
+        href="mailto:jerinraj256@gmail.com"
+        class="side-link email-link"
+      >
+        jerinraj256@gmail.com
+      </a>
 
       <div class="side-divider"></div>
-      <div class="side-label">Verified Credentials</div>
+
+      <div class="side-label">
+        Certifications &amp; Learning
+      </div>
 
       <div class="cred-item">
-        <div class="cred-title"><span style="color:var(--accent);">✓</span> ISO/IEC 27001 ISMS Associate</div>
-        <div class="cred-sub">SkillFront • Earned</div>
+        <div class="cred-title">
+          <span style="color:var(--accent);">✓</span>
+          ISO/IEC 27001 ISMS Associate
+        </div>
+        <div class="cred-sub">
+          SkillFront · Earned
+        </div>
       </div>
+
       <div class="cred-item">
-        <div class="cred-title"><span style="color:var(--gold);">◐</span> Intro to Cybersecurity</div>
-        <div class="cred-sub">Cisco Networking Academy</div>
+        <div class="cred-title">
+          <span style="color:var(--gold);">◐</span>
+          Introduction to Cybersecurity
+        </div>
+        <div class="cred-sub">
+          Cisco Networking Academy
+        </div>
       </div>
+
       <div class="cred-item">
-        <div class="cred-title"><span style="color:var(--accent);">◷</span> AWS Cloud Practitioner</div>
-        <div class="cred-sub">CLF-C02 • Target: Mar 2027</div>
+        <div class="cred-title">
+          <span style="color:var(--text-sub);">◷</span>
+          AWS Certified Cloud Practitioner
+        </div>
+        <div class="cred-sub">
+          CLF-C02 · Target: March 2027
+        </div>
       </div>
+
       <div class="cred-item">
-        <div class="cred-title"><span>🎓</span> B.Tech CSE (Cybersecurity)</div>
-        <div class="cred-sub">HITS • Graduating May 2027</div>
+        <div class="cred-title">
+          <span>🎓</span>
+          B.Tech CSE (Cybersecurity)
+        </div>
+        <div class="cred-sub">
+          Hindustan Institute of Technology and Science · Expected 2027
+        </div>
       </div>
 
       <div class="status-pill">
         <span class="pulse"></span>
-        <span>Available for GRC &amp; Cloud Sec Roles (Mid-2027)</span>
+        <span>Seeking graduate opportunities from mid-2027</span>
       </div>
+
     </aside>
 
-    <!-- Right Scrollable Main Panel -->
-    <main class="main">
-      <!-- Background & Philosophy -->
-      <section class="panel">
-        <div class="sec-title">Background &amp; Philosophy</div>
+    <!-- MAIN CONTENT -->
+
+    <main class="main" id="main-content">
+
+      <!-- ABOUT -->
+
+      <section class="panel" id="about">
+
+        <div class="sec-title">About</div>
+
         <p class="philo-text">
-          Growing up with roots in <strong>Ajman, UAE</strong>, and pursuing Cybersecurity in India, I bridge the gap between strict regulatory frameworks and modern cloud architecture. I focus on turning complex governance standards (<strong>ISO/IEC 27001, NIST CSF 2.0, UAE PDPL</strong>) into automated, developer-friendly cloud guardrails rather than static spreadsheets.
+
+          I am a final-year
+          <strong>B.Tech Computer Science student specializing in Cybersecurity</strong>,
+          with a growing focus on
+          <strong>Cloud Security, Governance, Risk, and Compliance (GRC)</strong>.
+
+          I am interested in understanding how security controls are designed,
+          implemented, assessed, and aligned with frameworks such as
+          <strong>ISO/IEC 27001</strong> and
+          <strong>NIST Cybersecurity Framework 2.0</strong>.
+
         </p>
+
+        <p class="small-note">
+
+          This portfolio documents my learning, academic work, and hands-on projects.
+          Project status is stated on each card so completed work can be distinguished
+          from planned work.
+
+        </p>
+
       </section>
 
-      <!-- Featured Security & GRC Projects -->
-      <section class="panel">
-        <div class="sec-title">Featured Security &amp; GRC Projects</div>
-        <div class="proj-grid">
-          <div class="proj-card">
-            <h3>CyberAssist — AI Post-Cyber Incident Response</h3>
-            <p>AI-assisted incident response and digital evidence chain-of-custody system streamlining post-breach documentation and audit readiness.</p>
-            <div class="tags">
-              <span class="tag">NIST SP 800-61</span>
-              <span class="tag">ISO 27001 A.5.24</span>
-              <span class="tag">Forensics</span>
-            </div>
-            <span class="status-badge" style="color:var(--accent);">● Built / Documenting</span>
-          </div>
+      <!-- PROJECTS -->
 
-          <div class="proj-card">
-            <h3>UAE Fintech Cloud Enterprise Risk Register</h3>
-            <p>20-risk quantitative register for an ADGM/Dubai cloud fintech, mapping inherent &amp; residual risk to ISO 27001:2022, NIST CSF 2.0, and UAE IA Standards.</p>
+      <section class="panel" id="projects">
+
+        <div class="sec-title">
+          Security &amp; GRC Projects
+        </div>
+
+        <div class="proj-grid">
+
+          <article class="proj-card">
+
+            <h3>
+              CyberAssist — Post-Cyber Incident Response
+            </h3>
+
+            <p>
+              An academic project exploring case management and digital evidence
+              handling for post-cyber-fraud incident response, including evidence
+              integrity and case tracking.
+            </p>
+
+            <div class="tags">
+              <span class="tag">Incident Response</span>
+              <span class="tag">Digital Evidence</span>
+              <span class="tag">SHA-256</span>
+              <span class="tag">NIST SP 800-61</span>
+            </div>
+
+            <span class="status-badge" style="color:var(--accent);">
+              ● Built / documenting
+            </span>
+
+          </article>
+
+          <article class="proj-card">
+
+            <h3>
+              UAE Cloud Enterprise Risk Register
+            </h3>
+
+            <p>
+              A planned sample risk assessment for a hypothetical UAE cloud-based
+              organization, covering risk scenarios, inherent and residual risk,
+              control mapping, and treatment plans.
+            </p>
+
             <div class="tags">
               <span class="tag">ISO 27001:2022</span>
-              <span class="tag">UAE IA Standards</span>
-              <span class="tag">ADGM</span>
+              <span class="tag">NIST CSF 2.0</span>
+              <span class="tag">Cloud Risk</span>
             </div>
-            <span class="status-badge" style="color:var(--gold);">◐ Up Next (Week 1)</span>
-          </div>
 
-          <div class="proj-card">
-            <h3>AWS Least-Privilege IAM &amp; Guardrails</h3>
-            <p>Custom JSON IAM policies, permission boundaries, and continuous compliance detection using AWS Config, CloudTrail &amp; Security Hub.</p>
+            <span class="status-badge" style="color:var(--gold);">
+              ◐ Planned / in development
+            </span>
+
+          </article>
+
+          <article class="proj-card">
+
+            <h3>
+              AWS Least-Privilege IAM &amp; Guardrails
+            </h3>
+
+            <p>
+              A planned hands-on lab to explore IAM policies, least-privilege
+              access, permission boundaries, CloudTrail logging, and configuration
+              monitoring.
+            </p>
+
             <div class="tags">
               <span class="tag">AWS IAM</span>
+              <span class="tag">AWS CloudTrail</span>
               <span class="tag">AWS Config</span>
-              <span class="tag">Zero Trust</span>
             </div>
-            <span class="status-badge" style="color:var(--text-sub);">○ Planned (Feb 2027)</span>
-          </div>
 
-          <div class="proj-card">
-            <h3>UAE AI &amp; Vendor Governance Framework</h3>
-            <p>35-point vendor security &amp; LLM data-sovereignty due-diligence toolkit aligned with ISO/IEC 42001 and UAE Federal PDPL.</p>
+            <span class="status-badge" style="color:var(--text-sub);">
+              ○ Planned · February 2027
+            </span>
+
+          </article>
+
+          <article class="proj-card">
+
+            <h3>
+              AI &amp; Third-Party Vendor Governance
+            </h3>
+
+            <p>
+              A planned governance toolkit exploring vendor due diligence,
+              data handling, AI-related risks, and relevant privacy and
+              management-system considerations.
+            </p>
+
             <div class="tags">
               <span class="tag">ISO/IEC 42001</span>
-              <span class="tag">UAE PDPL</span>
               <span class="tag">Third-Party Risk</span>
+              <span class="tag">Privacy</span>
             </div>
-            <span class="status-badge" style="color:var(--text-sub);">○ Planned (Jan 2027)</span>
-          </div>
+
+            <span class="status-badge" style="color:var(--text-sub);">
+              ○ Planned · January 2027
+            </span>
+
+          </article>
+
         </div>
+
       </section>
 
-      <!-- Live GRC Lab -->
-      <section class="panel">
+      <!-- INTERACTIVE GRC LAB -->
+
+      <section class="panel" id="risk-lab">
+
         <div class="lab-head">
+
           <div>
-            <div class="sec-title" style="margin-bottom:2px;">Live GRC Lab: Cloud Risk Register</div>
-            <p style="font-size:12px;color:var(--text-sub);">Filter sample cloud risks mapped to international &amp; UAE frameworks</p>
+
+            <div class="sec-title" style="margin-bottom:2px;">
+              Interactive GRC Lab: Sample Cloud Risks
+            </div>
+
+            <p style="font-size:12px;color:var(--text-sub);">
+              Filter illustrative cloud risk scenarios and view example
+              control considerations.
+            </p>
+
           </div>
-          <div class="filter-btns">
-            <button class="f-btn active" onclick="filterRisk('ALL', this)">All</button>
-            <button class="f-btn" onclick="filterRisk('CRITICAL', this)">Critical</button>
-            <button class="f-btn" onclick="filterRisk('HIGH', this)">High</button>
+
+          <div class="filter-btns" role="group" aria-label="Filter risks">
+
+            <button
+              class="f-btn active"
+              type="button"
+              data-filter="ALL"
+              aria-pressed="true"
+            >
+              All
+            </button>
+
+            <button
+              class="f-btn"
+              type="button"
+              data-filter="CRITICAL"
+              aria-pressed="false"
+            >
+              Critical
+            </button>
+
+            <button
+              class="f-btn"
+              type="button"
+              data-filter="HIGH"
+              aria-pressed="false"
+            >
+              High
+            </button>
+
           </div>
+
         </div>
-        <div style="overflow-x:auto;">
+
+        <div class="table-wrap">
+
           <table>
+
             <thead>
               <tr>
-                <th>Risk ID &amp; Scenario</th>
-                <th>Severity</th>
-                <th>Framework Control</th>
-                <th>Automated Mitigation</th>
+                <th scope="col">Risk ID &amp; Scenario</th>
+                <th scope="col">Illustrative Severity</th>
+                <th scope="col">Example Framework Mapping</th>
+                <th scope="col">Suggested Treatment</th>
               </tr>
             </thead>
-            <tbody id="risk-body"></tbody>
+
+            <tbody id="risk-body">
+              <tr>
+                <td colspan="4">Loading sample risks…</td>
+              </tr>
+            </tbody>
+
           </table>
+
         </div>
+
+        <p class="small-note">
+
+          These four entries are illustrative examples, not the results of a
+          completed organizational risk assessment. Severity and framework
+          mappings must be validated against the relevant environment, scope,
+          and applicable requirements. Suggested treatments are not automated
+          remediations.
+
+        </p>
+
       </section>
 
-      <!-- Featured Technical Article -->
-      <section class="panel" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;">
+      <!-- AWS ARTICLE -->
+
+      <section class="panel article-panel" id="writing">
+
         <div>
-          <div class="sec-title" style="margin-bottom:4px;">Featured Technical Writing • AWS Builder Center</div>
-          <h3 style="font-size:16px;font-weight:700;">"Why Least Privilege in AWS IAM Is a GRC Control"</h3>
-          <p style="font-size:12.5px;color:var(--text-muted);margin-top:2px;">Connecting technical IAM policy design directly to audit readiness and compliance.</p>
+
+          <div class="sec-title" style="margin-bottom:4px;">
+            Technical Writing · AWS Builder Center
+          </div>
+
+          <h3>
+            Cloud Security Is More Than Technology:
+            Why Governance, Risk, and Compliance Matter in AWS
+          </h3>
+
+          <p>
+            Exploring the AWS Shared Responsibility Model, cloud security
+            services, and the role of GRC.
+          </p>
+
         </div>
-        <a href="https://linkedin.com" target="_blank" class="side-link" style="padding:9px 16px;">Read on LinkedIn ↗</a>
+
+        <a
+          href="https://builder.aws.com/content/3NkJzfVmBvtCwVHbvtfVibAjvKN/cloud-security-is-more-than-technology-why-governance-risk-and-compliance-matter-in-aws"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="article-btn"
+        >
+          Read on AWS Builder ↗
+        </a>
+
       </section>
+
+      <footer class="footer">
+        © <span id="current-year">2026</span>
+        Jerinraj Tharmaraj · Built with HTML, CSS &amp; JavaScript
+      </footer>
+
     </main>
+
   </div>
 
+  <!-- JAVASCRIPT -->
+
   <script>
-    // Theme Switcher with Light Mode Default
+    "use strict";
+
+    // Theme switcher
+
+    const themeToggle = document.getElementById("theme-toggle");
+
     function applyTheme(theme) {
-      document.documentElement.setAttribute('data-theme', theme);
-      document.getElementById('theme-icon').textContent = theme === 'light' ? '🌙' : '☀️';
-      document.getElementById('theme-label').textContent = theme === 'light' ? 'Dark Mode' : 'Light Mode';
-      localStorage.setItem('jerin-theme', theme);
-    }
-    function toggleTheme() {
-      const current = document.documentElement.getAttribute('data-theme');
-      applyTheme(current === 'light' ? 'dark' : 'light');
-    }
-    const savedTheme = localStorage.getItem('jerin-theme');
-    if (savedTheme) {
-      applyTheme(savedTheme);
-    } else {
-      applyTheme('light');
+
+      const selectedTheme = theme === "dark" ? "dark" : "light";
+
+      document.documentElement.setAttribute("data-theme", selectedTheme);
+
+      document.getElementById("theme-icon").textContent =
+        selectedTheme === "light" ? "🌙" : "☀️";
+
+      document.getElementById("theme-label").textContent =
+        selectedTheme === "light" ? "Dark Mode" : "Light Mode";
+
+      themeToggle.setAttribute(
+        "aria-label",
+        selectedTheme === "light"
+          ? "Switch to dark mode"
+          : "Switch to light mode"
+      );
+
+      try {
+        localStorage.setItem("jerin-theme", selectedTheme);
+      } catch (error) {
+        // Site still works without browser storage.
+      }
+
     }
 
-    // Interactive Risk Filter
-    const risks = [
-      { id: "RSK-01", name: "Over-privileged IAM Role Escalation", sev: "CRITICAL", ctrl: "ISO 27001 A.5.15 / NIST PR.AA", fix: "IAM Permission Boundaries + MFA" },
-      { id: "RSK-02", name: "Unencrypted PII in S3 Cloud Buckets", sev: "CRITICAL", ctrl: "UAE PDPL Art. 20 / ISO A.8.24", fix: "AWS Config Auto-Remediation" },
-      { id: "RSK-03", name: "Shadow GenAI Vendor Data Transfer", sev: "HIGH", ctrl: "ISO/IEC 42001 / NIST AI RMF", fix: "Approved LLM Gateway + DLP" },
-      { id: "RSK-04", name: "Disabled Audit Logging in Production", sev: "HIGH", ctrl: "ISO 27001 A.8.15 / CIS AWS 3.1", fix: "Multi-Region CloudTrail + SCP" }
-    ];
-    function filterRisk(level, btn) {
-      if (btn) {
-        document.querySelectorAll('.f-btn').forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-      }
-      const list = level === "ALL" ? risks : risks.filter(r => r.sev === level);
-      document.getElementById("risk-body").innerHTML = list.map(r => `
-        <tr>
-          <td style="font-weight:600;color:var(--text-main);">${r.id}: ${r.name}</td>
-          <td><span class="${r.sev === 'CRITICAL' ? 'sev-crit' : 'sev-high'}">${r.sev}</span></td>
-          <td style="color:var(--accent);font-weight:600;">${r.ctrl}</td>
-          <td>${r.fix}</td>
-        </tr>
-      `).join("");
+    themeToggle.addEventListener("click", () => {
+
+      const currentTheme =
+        document.documentElement.getAttribute("data-theme");
+
+      applyTheme(currentTheme === "light" ? "dark" : "light");
+
+    });
+
+    let savedTheme = null;
+
+    try {
+      savedTheme = localStorage.getItem("jerin-theme");
+    } catch (error) {
+      // Default to light theme.
     }
-    filterRisk("ALL");
+
+    applyTheme(savedTheme || "light");
+
+
+    // Profile image fallback
+
+    const profilePhoto = document.getElementById("profile-photo");
+    const initials = document.getElementById("initials");
+
+    function showInitials() {
+      profilePhoto.hidden = true;
+      initials.hidden = false;
+    }
+
+    profilePhoto.addEventListener("error", showInitials);
+
+    if (profilePhoto.complete && profilePhoto.naturalWidth === 0) {
+      showInitials();
+    }
+
+
+    // Interactive risk register
+
+    const risks = [
+
+      {
+        id: "RSK-01",
+        name: "Over-privileged IAM role",
+        severity: "CRITICAL",
+        framework: "Access control / identity management",
+        treatment: "Review permissions; apply least privilege and MFA where appropriate."
+      },
+
+      {
+        id: "RSK-02",
+        name: "Sensitive data exposed through S3 permissions",
+        severity: "CRITICAL",
+        framework: "Data protection / access control",
+        treatment: "Review bucket policies, public-access settings, and encryption configuration."
+      },
+
+      {
+        id: "RSK-03",
+        name: "Unapproved generative AI vendor handling sensitive data",
+        severity: "HIGH",
+        framework: "Third-party risk / information protection",
+        treatment: "Assess vendor, data flows, contractual safeguards, and approved-use policy."
+      },
+
+      {
+        id: "RSK-04",
+        name: "Insufficient audit logging in a production account",
+        severity: "HIGH",
+        framework: "Logging and monitoring",
+        treatment: "Enable and review appropriate account-level audit logging and alerting."
+      }
+
+    ];
+
+    const riskBody = document.getElementById("risk-body");
+
+    const filterButtons = document.querySelectorAll(".f-btn");
+
+    function renderRisks(level = "ALL") {
+
+      const filteredRisks =
+        level === "ALL"
+          ? risks
+          : risks.filter(risk => risk.severity === level);
+
+      riskBody.replaceChildren();
+
+      if (filteredRisks.length === 0) {
+
+        const row = document.createElement("tr");
+        const cell = document.createElement("td");
+
+        cell.colSpan = 4;
+        cell.textContent = "No sample risks match this filter.";
+
+        row.appendChild(cell);
+        riskBody.appendChild(row);
+
+        return;
+
+      }
+
+      filteredRisks.forEach(risk => {
+
+        const row = document.createElement("tr");
+
+        const nameCell = document.createElement("td");
+        nameCell.className = "risk-name";
+        nameCell.textContent = `${risk.id}: ${risk.name}`;
+
+        const severityCell = document.createElement("td");
+
+        const severityBadge = document.createElement("span");
+
+        severityBadge.className =
+          risk.severity === "CRITICAL"
+            ? "sev-crit"
+            : "sev-high";
+
+        severityBadge.textContent = risk.severity;
+
+        severityCell.appendChild(severityBadge);
+
+        const frameworkCell = document.createElement("td");
+        frameworkCell.className = "framework";
+        frameworkCell.textContent = risk.framework;
+
+        const treatmentCell = document.createElement("td");
+        treatmentCell.textContent = risk.treatment;
+
+        row.append(
+          nameCell,
+          severityCell,
+          frameworkCell,
+          treatmentCell
+        );
+
+        riskBody.appendChild(row);
+
+      });
+
+    }
+
+    filterButtons.forEach(button => {
+
+      button.addEventListener("click", () => {
+
+        filterButtons.forEach(item => {
+
+          item.classList.remove("active");
+          item.setAttribute("aria-pressed", "false");
+
+        });
+
+        button.classList.add("active");
+        button.setAttribute("aria-pressed", "true");
+
+        renderRisks(button.dataset.filter);
+
+      });
+
+    });
+
+    // Dynamic copyright year
+
+    document.getElementById("current-year").textContent =
+      new Date().getFullYear();
+
+    // Initial risk table
+
+    renderRisks("ALL");
+
   </script>
+
 </body>
 </html>
