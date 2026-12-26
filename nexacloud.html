@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NexaCloud ISO 27001 Readiness | Jerinraj Tharmaraj</title>
+<meta name="description" content="GRC portfolio of Jerinraj Tharmaraj, featuring an ISO/IEC 27001:2022 readiness simulation with downloadable deliverables.">
+<style>
+:root{--bg:#f8fafc;--card:#fff;--text:#0f172a;--muted:#475569;--border:#e2e8f0;--accent:#047857;--soft:#d1fae5;--red:#dc2626;--amber:#d97706;--yellow:#facc15}
+[data-theme=dark]{--bg:#09090b;--card:#111114;--text:#fafafa;--muted:#a1a1aa;--border:#27272a;--accent:#10b981;--soft:#064e3b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+a{color:var(--accent)}
+.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:9;background:var(--bg);border-bottom:1px solid var(--border)}
+.nav{min-height:66px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.nav a{font-weight:600;font-size:14px;margin-right:18px;text-decoration:none;color:var(--muted)}
+button{font:inherit;font-size:13px;border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:8px;padding:7px 12px;cursor:pointer}
+button.on,.btn{background:var(--accent);color:#fff;border-color:var(--accent)}
+.btn{display:inline-block;padding:9px 15px;border-radius:8px;font-weight:700;font-size:13px;text-decoration:none;margin:14px 8px 0 0}
+.layout{display:grid;grid-template-columns:minmax(0,1fr);max-width:900px;padding:36px 0 60px}
+aside{position:sticky;top:96px;align-self:start;text-align:center}
+.box{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:22px}
+.avatar{width:130px;height:130px;border-radius:50%;border:4px solid var(--accent);background:var(--soft);margin:0 auto 14px;overflow:hidden;display:grid;place-items:center;font-size:34px;font-weight:800;position:relative}
+.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+aside p,.muted{color:var(--muted);font-size:13px}
+aside h1{font-size:21px}
+aside hr{border:0;border-top:1px solid var(--border);margin:16px 0}
+section{margin-bottom:46px}
+h2{font-size:clamp(24px,3.4vw,34px);line-height:1.2;margin-bottom:10px}
+h3{font-size:18px;margin:30px 0 10px}
+.stats,.grid,.road{display:grid;gap:12px}
+.stats{grid-template-columns:repeat(4,1fr);margin-top:18px}
+.stats b{display:block;font-size:28px;color:var(--accent)}
+.stats span{font-size:12px;color:var(--muted)}
+.grid{grid-template-columns:repeat(2,1fr)}
+.road{grid-template-columns:repeat(3,1fr)}
+.road .box{border-top:4px solid var(--accent);font-size:13px}
+figure{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:12px}
+figure img{width:100%;height:190px;object-fit:cover;object-position:top;background:#fff;cursor:zoom-in;border-radius:6px}
+figcaption{font-size:13px;margin-top:8px}
+.wide img{height:auto}
+.slides{display:flex;gap:12px;overflow-x:auto;padding-bottom:8px}
+.slides img{width:320px;background:#fff;border:1px solid var(--border);border-radius:8px;cursor:zoom-in}
+.bar{display:flex;height:30px;border-radius:7px;overflow:hidden;margin:6px 0 4px}
+.bar i{display:grid;place-items:center;font:700 12px system-ui;color:#111}
+.heat{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin:10px 0 4px}
+.heat button{height:52px;padding:2px;border:0;color:#111;font-size:11px;font-weight:800}
+.heat button:disabled{opacity:.3;cursor:default}
+.low{background:#86efac!important}.medium{background:var(--yellow)!important}.high{background:#fb923c!important}.critical{background:#f87171!important}
+#riskInfo{font-size:13px;margin-top:10px;min-height:70px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:9px 7px;border-bottom:1px solid var(--border)}
+ul{padding-left:18px;font-size:14px}
+li{margin:6px 0}
+dialog{margin:auto;width:96vw;max-height:92vh;border:0;border-radius:10px;padding:8px;background:#fff;overflow:auto}
+dialog img{width:100%;min-width:900px}
+dialog::backdrop{background:rgba(0,0,0,.8)}
+footer{text-align:center;padding:24px;border-top:1px solid var(--border);font-size:12px;color:var(--muted)}
+@media(max-width:800px){.layout{grid-template-columns:minmax(0,1fr)}aside{position:static}.stats{grid-template-columns:repeat(2,1fr)}.grid,.road{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a href="index.html#projects">← Back to portfolio</a>
+<nav><a href="#nexacloud">Overview</a><a href="#deliverables">Deliverables</a></nav>
+<button id="theme" type="button" aria-label="Toggle dark mode">☾</button>
+</div></header>
+
+<div class="wrap layout">
+
+<main>
+<section id="nexacloud">
+<p class="muted">Featured project. Portfolio simulation with a fictional company.</p>
+<h2>Is a cloud logistics company ready for ISO/IEC 27001? Not yet. Here is the evidence and the 90-day plan.</h2>
+<p>NexaCloud Logistics is a fictional 200-person Dubai SaaS company that wants certification to win enterprise clients. I scoped it, scored its risks, drafted a policy, ran a simulated readiness check and prepared the management briefing.</p>
+<a class="btn" href="#deliverables">See my deliverables</a>
+<div class="stats">
+<div class="box"><b>10</b><span>risks scored, 2 Critical and 8 High</span></div>
+<div class="box"><b>20/93</b><span>Annex A controls in the starter SoA</span></div>
+<div class="box"><b>15</b><span>audit checks, 8 non-conformities</span></div>
+<div class="box"><b>4</b><span>Major gaps to close first</span></div>
+</div>
+
+<h3>How the work connects</h3>
+<figure class="wide"><img src="assets/framework.png" alt="Framework: draft policies, planned cloud controls, internal audit, management review"></figure>
+
+<h3>Risk heat map</h3>
+<button type="button" class="on" data-view="now">Inherent risk</button>
+<button type="button" data-view="target">Target after treatment</button>
+<p class="muted">Rows are likelihood (5 at top), columns are impact (1 to 5). Select a cell to see its risks. Targets are not yet achieved.</p>
+<div class="heat" id="heat"></div>
+<div class="box" id="riskInfo" aria-live="polite"></div>
+
+<h3>Control and audit position</h3>
+<p class="muted">Statement of Applicability, 20 controls</p>
+<div class="bar"><i class="critical" style="flex:5">5</i><i class="medium" style="flex:14">14</i><i style="flex:1;background:#cbd5e1">1</i></div>
+<p class="muted">Red: not implemented. Yellow: not verified. Grey: not applicable.</p>
+<p class="muted" style="margin-top:14px">Readiness checklist, 15 checks (11 are simulated scenarios)</p>
+<div class="bar"><i class="low" style="flex:2">2</i><i class="medium" style="flex:5">5</i><i class="critical" style="flex:8">8</i></div>
+<p class="muted">Green: conforming. Yellow: observation. Red: non-conformity (4 Major, 4 Minor).</p>
+
+<h3>The four Major gaps</h3>
+<div class="scroll"><table>
+<tr><th>Clause or control</th><th>Gap</th><th>Fix</th></tr>
+<tr><td>5.2 / A.5.1</td><td>Security policy not approved</td><td>Approve, publish, collect acknowledgements</td></tr>
+<tr><td>6.1.3 d</td><td>SoA incomplete and unapproved</td><td>Assess all 93 controls</td></tr>
+<tr><td>A.5.18</td><td>No access reviews or leaver process</td><td>Define the process, run a quarterly review</td></tr>
+<tr><td>A.8.5</td><td>MFA not enforced (simulated)</td><td>Enforce MFA, admins first</td></tr>
+</table></div>
+
+<h3>90-day remediation roadmap</h3>
+<div class="road">
+<div class="box"><b>Days 0 to 30</b><br>Approve policies, enforce MFA, block public S3, scan for secrets, record ISMS context, start training</div>
+<div class="box"><b>Days 31 to 60</b><br>First access review, assess all 93 controls, central logging, configuration checks, patch deadlines</div>
+<div class="box"><b>Days 61 to 90</b><br>Restore test, supplier reviews, cloud service register, data inventory</div>
+</div>
+
+<h3>Judgement calls I made</h3>
+<ul>
+<li>Marked unconfirmed controls “Not Verified” instead of assuming they work.</li>
+<li>Labelled invented audit findings as simulated, and kept them out of the SoA status.</li>
+<li>Kept UAE IA as orientation only, separate from ISO mapping.</li>
+<li>Stated the limit: I prepared and checked the work, so this is not an independent audit.</li>
+</ul>
+</section>
+
+<section id="deliverables">
+<h2>Deliverables</h2>
+<p class="muted">Select any preview to enlarge it.</p>
+<div class="grid">
+<figure><img src="assets/soa.png" alt="Statement of Applicability table"><figcaption><b>Statement of Applicability</b><br><a href="files/01_NexaCloud_ISO27001_SoA_and_Risk_Register.xlsx" download>Download Excel</a></figcaption></figure>
+<figure><img src="assets/risks.png" alt="Risk register table"><figcaption><b>Risk register</b><br>In the same workbook as the SoA</figcaption></figure>
+<figure><img src="assets/policy.png" alt="First page of the cloud security policy"><figcaption><b>Cloud security and access control policy (draft)</b><br><a href="files/02_Cloud_Security_and_Access_Control_Policy.pdf" target="_blank">Read PDF</a></figcaption></figure>
+<figure><img src="assets/audit.png" alt="Readiness audit checklist"><figcaption><b>Readiness audit checklist</b><br><a href="files/03_ISO27001_Readiness_Audit_Checklist.xlsx" download>Download Excel</a></figcaption></figure>
+</div>
+<h3>Management review deck</h3>
+<div class="slides" id="slides"></div>
+<a class="btn" href="files/04_Management_Review_Deck.pptx" download>Download PowerPoint</a>
+</section>
+
+</main>
+</div>
+<footer>© 2026 Jerinraj Tharmaraj</footer>
+<dialog id="zoom" aria-label="Enlarged preview"><form method="dialog"><button>Close</button></form><img alt=""></dialog>
+
+<script>
+const $=s=>document.querySelector(s), root=document.documentElement;
+function setTheme(t){root.dataset.theme=t;$("#theme").textContent=t==="dark"?"☀":"☾";try{localStorage.setItem("portfolio-theme",t)}catch(e){}}
+try{setTheme(localStorage.getItem("portfolio-theme")||"light")}catch(e){}
+$("#theme").onclick=()=>setTheme(root.dataset.theme==="dark"?"light":"dark");
+
+// id, title, owner, likelihood, impact, target likelihood, target impact
+const risks=[["R-01","AWS account takeover","CTO",4,5,1,5],["R-02","Excess or leftover access","CTO",4,4,2,4],["R-03","Public or misconfigured S3","Head of Engineering",3,5,1,5],["R-04","Secrets exposed in source code","Head of Engineering",4,5,2,4],["R-05","Security events not detected","CTO",4,4,2,3],["R-06","Third-party API breach or outage","COO",3,4,2,4],["R-07","Data cannot be restored","CTO",2,5,2,3],["R-08","Unpatched systems or libraries","Head of Engineering",3,4,2,4],["R-09","Microsoft 365 phishing","COO",4,4,2,3],["R-10","Personal data handled wrongly","COO",3,4,2,4]];
+const level=s=>s>=17?"critical":s>=10?"high":s>=5?"medium":"low";
+function draw(view){
+ const k=view==="now"?3:5;
+ $("#heat").innerHTML="";
+ $("#riskInfo").textContent="Select a highlighted cell.";
+ for(let l=5;l>0;l--)for(let i=1;i<=5;i++){
+  const hit=risks.filter(r=>r[k]===l&&r[k+1]===i), b=document.createElement("button");
+  b.type="button";b.className=level(l*i);b.disabled=!hit.length;
+  b.textContent=hit.map(r=>r[0]).join(" ")||l*i;
+  b.setAttribute("aria-label",`Likelihood ${l}, impact ${i}, ${hit.length} risks`);
+  b.onclick=()=>$("#riskInfo").innerHTML=hit.map(r=>`<p><b>${r[0]} ${r[1]}</b> (${r[2]}): score ${r[3]*r[4]}, target ${r[5]*r[6]}</p>`).join("");
+  $("#heat").append(b);
+ }
+}
+document.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>{
+ document.querySelectorAll("[data-view]").forEach(x=>x.classList.toggle("on",x===b));draw(b.dataset.view);
+});
+draw("now");
+for(let n=1;n<=6;n++)$("#slides").insertAdjacentHTML("beforeend",`<img src="assets/deck-${n}.png" alt="Management review slide ${n}">`);
+document.addEventListener("click",e=>{
+ if(e.target.matches("figure img,.slides img")){$("#zoom img").src=e.target.src;$("#zoom img").alt=e.target.alt;$("#zoom").showModal()}
+});
+</script>
+</body>
+</html>
