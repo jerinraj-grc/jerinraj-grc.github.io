@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GulfCart AI Governance &amp; PDPL | Jerinraj Tharmaraj</title>
+<style>
+:root{--bg:#f8fafc;--card:#fff;--text:#0f172a;--muted:#475569;--border:#e2e8f0;--accent:#059669;--accent-light:#d1fae5}
+[data-theme="dark"]{--bg:#09090b;--card:#111114;--text:#fafafa;--muted:#a1a1aa;--border:#27272a;--accent:#10b981;--accent-light:#064e3b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;transition:background .2s,color .2s}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{width:min(1040px,92%);margin:auto}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.nav{min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.nav-links{display:flex;gap:18px;align-items:center;font-size:14px;font-weight:600}
+.btn-theme{border:1px solid var(--border);background:var(--card);color:var(--text);padding:6px 11px;border-radius:8px;cursor:pointer}
+.hero{padding:48px 0 32px}
+.badge{display:inline-block;padding:5px 11px;border-radius:7px;background:var(--accent-light);color:var(--accent);font-size:12px;font-weight:700;margin-bottom:14px}
+h1{font-size:clamp(26px,4vw,38px);line-height:1.2;margin-bottom:14px}
+.lead{color:var(--muted);max-width:740px;margin-bottom:22px}
+.btn{display:inline-block;padding:10px 18px;background:var(--accent);color:#fff;border-radius:9px;font-weight:700;font-size:14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:28px 0}
+.kpi,.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px}
+.kpi strong{font-size:26px;color:var(--accent);display:block;line-height:1.1;margin-bottom:4px}
+.kpi span{font-size:13px;color:var(--muted)}
+section{margin:36px 0}
+h2{font-size:22px;margin-bottom:8px}
+.sub{color:var(--muted);font-size:14px;margin-bottom:18px}
+.toggle-row{display:flex;gap:8px;margin-bottom:16px}
+.t-btn{padding:7px 14px;border-radius:8px;border:1px solid var(--border);background:var(--card);color:var(--text);font-size:13px;font-weight:600;cursor:pointer}
+.t-btn.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+.grid-wrap{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.matrix{display:grid;grid-template-columns:36px repeat(5,1fr);gap:6px;text-align:center;font-size:12px;font-weight:700}
+.m-head{color:var(--muted);padding:6px 0}
+.cell{padding:14px 6px;border-radius:8px;cursor:pointer;border:2px solid transparent;transition:.15s}
+.cell.selected{border-color:var(--text)}
+.c-low{background:#dcfce7;color:#166534}.c-med{background:#fef9c3;color:#854d0e}.c-high{background:#ffedd5;color:#9a3412}.c-crit{background:#fee2e2;color:#991b1b}
+.risk-item{padding:12px;border:1px solid var(--border);border-radius:10px;margin-bottom:10px;font-size:13px}
+.risk-item strong{display:block;margin-bottom:4px}
+.list-clean{padding-left:18px;color:var(--muted);font-size:14px}
+.list-clean li{margin:8px 0}
+.deliv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.deliv-grid h3{font-size:16px;margin-bottom:6px}
+.deliv-grid p{font-size:13px;color:var(--muted);margin-bottom:14px}
+.deliv-links{display:flex;gap:12px;font-size:13px;font-weight:700}
+footer{border-top:1px solid var(--border);padding:24px 0;text-align:center;color:var(--muted);font-size:12px;margin-top:48px}
+@media(max-width:760px){.grid-wrap{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a href="index.html" style="font-weight:700">← Back to portfolio</a>
+<div class="nav-links"><a href="#overview">Overview</a><a href="#heatmap">Risk Map</a><a href="#deliverables">Deliverables</a><button class="btn-theme" id="themeBtn">☾</button></div>
+</div></header>
+
+<main class="wrap">
+<section class="hero" id="overview">
+<span class="badge">Featured Project · Portfolio Simulation (Fictional Company)</span>
+<h1>Is a Dubai e-commerce firm ready for AI Governance &amp; UAE PDPL? Not yet. Here is the gap analysis and 90-day plan.</h1>
+<p class="lead">GulfCart Technologies LLC is a simulated 150-employee Dubai e-commerce firm (300,000 customers, AED 48M revenue) running five AI systems without formal inventory, DPIA, or vendor controls. I separated mandatory UAE PDPL obligations from voluntary ISO/IEC 42001 and NIST AI RMF controls.</p>
+<a class="btn" href="#deliverables">Explore Deliverables ↓</a>
+
+<div class="kpis">
+<div class="kpi"><strong>5 Systems</strong><span>Chatbot, Recommender, Analytics, Fraud &amp; CV Screening</span></div>
+<div class="kpi"><strong>10 Risks</strong><span>4 Critical &amp; 5 High inherent; all reduced to Medium/Low target</span></div>
+<div class="kpi"><strong>19 / 30</strong><span>Sample LLM API vendor score (Conditional Hold)</span></div>
+<div class="kpi"><strong>30-60-90</strong><span>Capacity-aware remediation roadmap for lean teams</span></div>
+</div>
+</section>
+
+<section id="heatmap">
+<h2>Interactive 5×5 AI Risk Heat Map</h2>
+<p class="sub">Rows = Likelihood (5 at top), Columns = Impact (1 to 5). Click any cell to inspect risks.</p>
+<div class="toggle-row">
+<button class="t-btn active" data-mode="inherent">Inherent Risk (Before Controls)</button>
+<button class="t-btn" data-mode="target">Target Residual Risk</button>
+</div>
+<div class="grid-wrap">
+<div class="card"><div class="matrix" id="matrixGrid"></div></div>
+<div class="card" id="riskDetail"><p style="color:var(--muted);font-size:14px">Select a populated cell on the heat map to view the risks, PDPL triggers, and proposed controls.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Key Analytical Judgment Calls</h2>
+<div class="card">
+<ul class="list-clean">
+<li><strong>Mandatory Law vs. Voluntary Frameworks:</strong> Mapped legal duties strictly to UAE PDPL (Federal Decree-Law No. 45 of 2021), while keeping ISO/IEC 42001:2023, ISO/IEC 27001:2022, and NIST AI RMF 1.0 as voluntary alignment.</li>
+<li><strong>Unverified Current State:</strong> Logged 12 explicit assumptions (A01–A12) and left Current Residual Risk unrated rather than assuming unverified controls operate effectively.</li>
+<li><strong>UAE Regulatory Nuance:</strong> Noted pending PDPL Executive Regulations (Dec 2026) while advising immediate action, and clarified that cross-border transfers require a valid Art. 22/23 ground rather than mandatory local hosting.</li>
+<li><strong>Operational Feasibility:</strong> Designed manual fallbacks (e.g., holding suspect payments for review instead of auto-blocking) tailored to lean Legal (2) and InfoSec (3) teams.</li>
+</ul>
+</div>
+</section>
+
+<section id="deliverables">
+<h2>Project Deliverables</h2>
+<p class="sub">Open browser-ready PDFs or download the original editable spreadsheets and slides from GitHub.</p>
+<div class="deliv-grid">
+<div class="card">
+<h3>01. AI Inventory &amp; Risk Register</h3>
+<p>5x5 scoring methodology, 12 assumptions, 5-system inventory, and 10 scored AI risks.</p>
+<div class="deliv-links">
+<a href="https://github.com" target="_blank" rel="noopener noreferrer">View PDF ↗</a>
+<a href="https://github.com">Download .xlsx ↓</a>
+</div>
+</div>
+<div class="card">
+<h3>02. UAE PDPL &amp; ISO 42001 Gap Report</h3>
+<p>Mandatory PDPL gap matrix, voluntary framework alignment, and 30-60-90 day roadmap.</p>
+<div class="deliv-links">
+<a href="https://github.com" target="_blank" rel="noopener noreferrer">View PDF ↗</a>
+</div>
+</div>
+<div class="card">
+<h3>03. AI Vendor Due Diligence</h3>
+<p>15-question vendor privacy/security assessment and sample LLM API scoring (19/30).</p>
+<div class="deliv-links">
+<a href="https://github.com" target="_blank" rel="noopener noreferrer">View PDF ↗</a>
+<a href="https://github.com">Download .xlsx ↓</a>
+</div>
+</div>
+<div class="card">
+<h3>04. Executive Summary Deck</h3>
+<p>6-slide leadership briefing covering top risks, PDPL exposure, and management decisions.</p>
+<div class="deliv-links">
+<a href="https://github.com" target="_blank" rel="noopener noreferrer">View PDF ↗</a>
+<a href="https://github.com">Download .pptx ↓</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap">© 2026 Jerinraj Tharmaraj · Self-directed GRC &amp; AI Governance Portfolio Simulation</div></footer>
+
+<script>
+const risks=[
+{id:"R01",sys:"Customer Support Chatbot",title:"Customer data sent to LLM vendor without safeguards",law:"PDPL Art. 8, 22, 23",ctrl:"Sign DPA, confirm no-training/retention terms, mask PII, record transfer ground.",il:4,ii:4,tl:2,ti:3},
+{id:"R02",sys:"Customer Support Chatbot",title:"Prompt injection or wrong answers expose data",law:"PDPL Art. 5(4), 20",ctrl:"Enforce external order auth checks, approved FAQ grounding, injection testing.",il:3,ii:4,tl:2,ti:3},
+{id:"R03",sys:"Product Recommendation Engine",title:"Profiling without valid consent or working opt-out",law:"PDPL Art. 4, 6, 13, 17",ctrl:"Log explicit personalisation consent, build working opt-out, update notice.",il:4,ii:3,tl:2,ti:3},
+{id:"R04",sys:"Product Recommendation Engine",title:"Recommendations reveal sensitive traits",law:"PDPL Art. 1, 5(2)-(3)",ctrl:"Exclude sensitive health/religious product categories and review quarterly.",il:3,ii:4,tl:2,ti:4},
+{id:"R05",sys:"Customer Behaviour Analytics",title:"Order data reused and kept beyond purpose",law:"PDPL Art. 5(2), 5(7), 7(4)",ctrl:"Log in processing register, enforce retention deletion, pseudonymise dataset.",il:3,ii:3,tl:2,ti:2},
+{id:"R06",sys:"Customer Behaviour Analytics",title:"Analytics data leaked via broad access or exports",law:"PDPL Art. 7(1), 9, 20",ctrl:"RBAC, masked IDs, export restrictions, quarterly access reviews.",il:3,ii:4,tl:2,ti:3},
+{id:"R07",sys:"Fraud Detection System",title:"Genuine customers blocked with no human review",law:"PDPL Art. 18, 19",ctrl:"Human review queue, appeal channel, reason codes, mandatory high-value review.",il:4,ii:4,tl:2,ti:3},
+{id:"R08",sys:"Fraud Detection System",title:"Fraud model drift goes unnoticed",law:"PDPL Art. 5(4), 20(1)(d)",ctrl:"Define false-positive/chargeback thresholds, change approval, manual fallback.",il:3,ii:4,tl:2,ti:3},
+{id:"R09",sys:"AI Recruitment Screening",title:"Biased CV ranking disadvantages applicants",law:"PDPL Art. 5(1), 21",ctrl:"Strip protected proxies, run scheduled bias audits, ban automatic rejection.",il:4,ii:5,tl:2,ti:4},
+{id:"R10",sys:"AI Recruitment Screening",title:"Applicants not informed and cannot challenge results",law:"PDPL Art. 5(7), 13, 18",ctrl:"Publish AI applicant notice, human review for all rejections, CV retention limit.",il:4,ii:4,tl:2,ti:3}
+];
+let mode="inherent",sel=null;
+const grid=document.getElementById("matrixGrid"),detail=document.getElementById("riskDetail");
+function cls(s){return s>=16?"c-crit":s>=10?"c-high":s>=5?"c-med":"c-low"}
+function render(){
+let h='<div class="m-head">L\\I</div>';
+for(let c=1;c<=5;c++)h+='<div class="m-head">'+c+'</div>';
+for(let l=5;l>=1;l--){
+h+='<div class="m-head">'+l+'</div>';
+for(let i=1;i<=5;i++){
+const m=risks.filter(function(r){return mode==="inherent"?r.il===l&&r.ii===i:r.tl===l&&r.ti===i;});
+const s=l*i,isSel=sel&&sel.l===l&&sel.i===i;
+h+='<div class="cell '+cls(s)+(isSel?" selected":"")+'" onclick="pick('+l+','+i+')">'+(m.length?m.length+" risk"+(m.length>1?"s":""):"·")+'</div>';
+}}
+grid.innerHTML=h;
+}
+window.pick=function(l,i){
+sel={l:l,i:i};render();
+const m=risks.filter(function(r){return mode==="inherent"?r.il===l&&r.ii===i:r.tl===l&&r.ti===i;});
+if(!m.length){detail.innerHTML='<p style="color:var(--muted);font-size:14px">No risks in cell (L'+l+' × I'+i+' = '+(l*i)+').</p>';return;}
+detail.innerHTML=m.map(function(r){return '<div class="risk-item"><strong>'+r.id+' · '+r.title+' ('+r.sys+')</strong><div style="color:var(--accent);font-weight:600;margin-bottom:4px">'+r.law+' · Score: '+(l*i)+'</div><div style="color:var(--muted)">'+r.ctrl+'</div></div>';}).join("");
+};
+document.querySelectorAll(".t-btn").forEach(function(b){b.onclick=function(){
+document.querySelectorAll(".t-btn").forEach(function(x){x.classList.remove("active");});
+b.classList.add("active");mode=b.dataset.mode;sel=null;render();
+detail.innerHTML='<p style="color:var(--muted);font-size:14px">Select a populated cell on the heat map to view risks.</p>';
+};});
+const root=document.documentElement,tb=document.getElementById("themeBtn");
+if(localStorage.getItem("portfolio-theme")==="dark"){root.setAttribute("data-theme","dark");tb.textContent="☀";}
+tb.onclick=function(){const d=root.getAttribute("data-theme")==="dark";d?root.removeAttribute("data-theme"):root.setAttribute("data-theme","dark");localStorage.setItem("portfolio-theme",d?"light":"dark");tb.textContent=d?"☾":"☀";};
+render();pick(4,5);
+</script>
+  <script>
+const base="https://github.com/jerinraj-grc/GulfCart-AI-Governance-PDPL/";
+const links=["blob/main/01_GulfCart_AI_Inventory_and_Risk_Register.pdf","raw/main/01_GulfCart_AI_Inventory_and_Risk_Register%20(1).xlsx","blob/main/02_UAE_PDPL_and_ISO42001_Gap_Assessment.pdf","blob/main/03_Third_Party_AI_Vendor_Due_Diligence.pdf","raw/main/03_Third_Party_AI_Vendor_Due_Diligence.xlsx","blob/main/04_Executive_Summary_Deck.pdf","raw/main/04_Executive_Summary_Deck.pptx"];
+document.querySelectorAll(".deliv-links a").forEach(function(a,idx){if(links[idx])a.href=base+links[idx];});
+</script>
+</body>
+</html>
